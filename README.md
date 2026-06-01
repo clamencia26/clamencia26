@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Clamencia 👋
 
-<!--
-**clamencia26/clamencia26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst based in Berlin, Germany.
 
-Here are some ideas to get you started:
+I moved from Chennai to build a career in data analytics.
+M.Sc. in Data Analytics — Arden University Berlin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work with SQL, Python, Power BI, Tableau and Snowflake
+to turn messy data into decisions that actually get made.
+
+## What I work with
+- SQL — querying, cleaning, analysis
+- Python — Pandas, NumPy, Matplotlib
+- Power BI — DAX, Power Query, dashboards
+- Snowflake, Oracle, PostgreSQL
+
+## Projects
+- [Supply Chain Delay Analysis](https://github.com/clamencia26/supply-chain-delay-analysis) — SQL analysis of shipment delays across German logistics routes
+
+## Connect
+[LinkedIn](https://linkedin.com/in/clamenciaanthonyswamy)
